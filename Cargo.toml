@@ -1,0 +1,15 @@
+[package]
+name = "hypr-appvol"
+version = "0.1.0"
+edition = "2024"
+description = "Minimalist, zero-daemon active-window volume and mute controller for Hyprland"
+
+[dependencies]
+serde_json = "1"
+
+[profile.release]
+lto = true
+codegen-units = 1
+strip = true
+opt-level = "z"
+panic = "abort"
